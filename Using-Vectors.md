@@ -4,6 +4,6 @@ Using vectors in Pygame lib is started in 2 ways:
 > from Modules.Vector import Vector
 > from Modules.Vector import *   (This is not a good idea, avoid import by wildcard as often as possible)
 
-Create a variable such as "vec1", and assign it to "Vector(x, y)" where x and y are the integers you are passing in.
+Create a variable such as "vec1", and assign it to "Vector(x, y)" where x and y are the integers you are passing in.  
 ![Example of creating a vector variable.](https://i.imgur.com/Kql9cwj.png)
 
